@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+    <meta charset="UTF-8">
+    <head>
+        <style>
+            body{
+                background-color:rgb(38, 35, 35);
+            }
+            .box{
+               width:200px;
+               height: auto;
+               background: rgb(116, 50, 61);
+               border-radius: 10px;
+               padding:10px;
+               margin:auto;
+
+            }
+            .light{
+                width:150px;
+                height: 150px;
+                border-radius: 50%;
+                margin:20px;
+                transition: background-color 0.4s ease-in;
+            }
+            #red{
+                background-color: rgb(240, 149, 149);
+                animation: redlight 3s infinite;
+            }
+            #yellow{
+                background-color: rgb(224, 224, 33);
+                animation:yellowlight 3s infinite;
+            }
+            #green{
+                background-color: rgb(23, 216, 23);
+                animation:greenlight 3s infinite;
+            }
+            /*#red:hover{
+                background-color: red;
+            }
+            #yellow:hover{
+                background-color: yellow;
+            }
+            #green:hover{
+                background-color: green;
+            }*/
+            @keyframes redlight{
+                0%,33%{
+                    opacity:1;
+                    box-shadow:0 0 40px red;
+                }
+                34%,100%{
+                    opacity:0.2;
+                    box-shadow:none;
+                }
+            }
+            @keyframes yellowlight{
+                0%,33%{
+                    opacity:0.2;
+                    box-shadow:none;
+                }
+                34%,66%{
+                    opacity:1;
+                    box-shadow: 0 0 40px yellow;
+                }
+                67%,100%{
+                    opacity:0.2;
+                    box-shadow:none;
+                }
+            }
+            @keyframes greenlight{
+                0%,66%{
+                    opacity:0.2;
+                    box-shadow:none;
+                }
+                67%,100%{
+                    opacity:1;
+                    box-shadow:0 0 40px green;
+                }
+
+            }
+            .pole{
+                width:40px;
+                height:100px;
+                margin:auto;
+                background-color: rgb(117, 61, 71);
+                padding:10px;
+                border-radius: 5%;
+
+            }
+            .base{
+                width:150px;
+                height: 10px;background:rgb(116, 57, 67);
+                margin:auto;
+            }
+            .sun{
+                width:100px;
+                height:100px;
+                border-radius: 50%;
+                position:absolute;
+                background-color: white;
+                top:10px;
+                right:10px;
+                box-shadow: 0 0 100px yellow;
+
+
+            }
+            
+        </style>
+    </head>
+    <body>
+        <div class="box">
+                    <div class="light" id= "red"></div>
+        <div class="light" id="yellow"></div>
+        <div class="light" id="green"></div>
+
+        </div>
+        <div class="pole"></div>
+        <div class="base"></div>
+        <div class="sun"></div>
+    </body>
+
+</html>
