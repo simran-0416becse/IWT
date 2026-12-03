@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Table</title>
+
+    <style>
+        table {
+            width: 70%;
+            border-collapse: collapse;
+            text-align: center;
+        }
+
+        th {
+            background-color: purple;
+            color: white;
+            padding: 12px;
+        }
+
+        td {
+            padding: 10px;
+        }
+
+        .row1 {
+            background-color: rgb(204, 87, 105);
+        }
+
+        .row2 {
+            background-color: rgb(127, 191, 212);
+        }
+
+        .row3 {
+            background-color: rgb(162, 231, 162);
+        }
+
+        .title {
+            background-color: rgb(220, 185, 119);
+            color: white;
+            font-size: 25px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <table border="1">
+
+        <!-- Merged Heading -->
+        <tr>
+            <th clspan="4" class="title">
+                STUDENT INFORMATION
+            </th>
+        </tr>
+
+        <!-- Table Headings -->
+        <tr>
+            <th>Roll No.</th>
+            <th>Name</th>
+            <th>Course</th>
+            <th>Marks</th>
+        </tr>
+
+        <!-- Student Data -->
+        <tr class="row1">
+            <td>101</td>
+            <td>Simran</td>
+            <td rowspan="2">CSE</td>
+            <td>90</td>
+        </tr>
+
+        <tr class="row2">
+            <td>102</td>
+            <td>Rahul</td>
+            <td>85</td>
+        </tr>
+
+        <tr class="row3">
+            <td>103</td>
+            <td>Priya</td>
+            <td>CSE</td>
+            <td>95</td>
+        </tr>
+
+    </table>
+
+</body>
+</html>table.html
